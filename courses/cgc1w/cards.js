@@ -89,6 +89,62 @@
         Q("q6", "Canada is sometimes described as a country without racism today, but this idea doesn't always match the experiences of all communities.", TF, 0, "True. Many Black Canadians and other communities still report unequal treatment, so the \"no racism\" picture is incomplete."),
         Q("q7", "Giving every neighbourhood the exact same budget, no matter what it already has, is an example of:", ["equity", "equality", "segregation"], 1, "That is equality: the same for everyone. Equity would give more to the neighbourhood that started with less."),
         Q("q8", "Which is the best example of systemic racism?", ["one student insulting another", "a rule that places Black students in separate, underfunded schools", "a disagreement between neighbours"], 1, "A rule that affects a whole group through the school system is systemic. The others are individual acts.")
+      ]),
+
+      lesson("eq-l3", "Reading: a writer's experience of policing", [
+        E("e1", "What the reading is", [
+          "A 2015 magazine essay by Desmond Cole, a Black Canadian journalist who grew up in Oshawa, went to university in Kingston and lives in Toronto.",
+          "He describes being stopped, questioned or followed by police more than fifty times, and argues that this happens to him because he is Black."
+        ], "It is a first-person account, so the evidence is his own experiences plus some statistics he quotes."),
+        E("e2", "A childhood memory", [
+          "On a family road trip, a cousin tossed a tissue out of the car window and a police officer pulled them over. The writer, aged nine, saw his father become frightened and shaky.",
+          "Afterwards his father was furious: everyone in the car was Black, so a small mistake felt dangerous. That was the first time the writer understood his family was treated differently."
+        ]),
+        E("e3", "Racial profiling", [
+          "Racial profiling is when police or others treat someone as a suspect because of their race rather than anything they did.",
+          "Examples from the essay: police cars following him as he drove around Kingston; an officer stopping him while he walked a white friend home and asking her if she needed help; being held in a laneway while officers checked his ID; being told to always carry ID, which the law does not require."
+        ]),
+        E("e4", "Carding", [
+          "Carding is a Toronto police practice of stopping people on the street, asking for identification and recording details such as race, height, weight and eye colour in a police database, even when no crime is involved.",
+          "The essay says young Black men were targeted far more than others. In 2013, about a quarter of the people carded were Black, and the writer calculated he was about seventeen times more likely to be carded downtown than a white person."
+        ], "Police never showed evidence that carding reduced crime."),
+        E("e5", "Some numbers from the essay", [
+          "Black people were about 8.5 percent of Toronto's population and under 3 percent of Canada's, yet more than 9 percent of Canada's prisoners.",
+          "Black male inmates were more often placed in maximum-security prisons than inmates overall. The writer links this to being presumed guilty and punished more harshly for the same acts."
+        ]),
+        E("e6", "How it felt", [
+          "Fear at first: planning how to call for help if officers turned violent. Then anger. Then self-doubt, wondering whether he had somehow caused it.",
+          "Friends who were white often doubted his stories and asked what he had been doing, which made him question his own memory. He describes feeling like a prisoner in his own city."
+        ], "He borrows the idea of double consciousness: seeing yourself through your own eyes and through the eyes of a society that prejudges you."),
+        E("e7", "Image versus reality", [
+          "Toronto is often described as a multicultural city where skin colour no longer matters. The essay calls that naive.",
+          "Neighbourhoods where many Black people live are policed more heavily, which puts everyone there under extra scrutiny and feeds a cycle of arrests, prison and poverty."
+        ], "This is the geography link: where you live and walk shapes how you are treated by the systems around you."),
+        E("e8", "Safety and belonging", [
+          "Being asked where you are really from, or told that someone does not see colour, can make a person feel they do not belong or are being erased.",
+          "The writer asked to see his own police file and was told to file a Freedom of Information request, which can take months. He fears being permanently labelled as known to police."
+        ]),
+        E("e9", "Answering the post-reading questions", [
+          "For each question, give one specific example from the essay and then explain what it shows. Name the place and what happened, then connect it to the idea (profiling, carding, safety, belonging, image versus reality).",
+          "A strong answer to the last question contrasts the multicultural image with at least one statistic or experience from the essay."
+        ]),
+        T("t1", "Racial profiling", "treating someone as a suspect because of their race rather than their actions"),
+        T("t2", "Carding", "a police practice of stopping people, demanding ID and recording their personal details in a database without any arrest", "Toronto, from about 2005"),
+        T("t3", "Freedom of Information request", "a formal request to see records a government body holds about you", "can take months"),
+        T("t4", "Double consciousness", "seeing yourself both through your own eyes and through the eyes of a society that prejudges you", "an idea from W. E. B. Du Bois"),
+        T("t5", "Post-racial", "the claim that race no longer affects a person's chances", "the essay argues this is not true of Toronto"),
+        T("t6", "Diaspora", "people of a shared origin who now live spread across other places", "the Black diaspora in Toronto includes many different communities"),
+        T("t7", "Known to police", "police shorthand for a person who appears in their records, whether or not they have done anything wrong"),
+        T("t8", "Scrutiny", "close, suspicious watching"),
+        Q("q1", "Racial profiling means:", ["arresting someone who committed a crime", "treating someone as a suspect because of their race", "checking everyone's ID at a border"], 1, "Profiling is about who gets suspected, not what they did."),
+        Q("q2", "In the essay, carding is:", ["a library card for newcomers", "police recording people's details after street stops with no arrest", "a school ID system"], 1, "Carding put personal details into a police database after stops that involved no crime."),
+        Q("q3", "The writer says police stopped him at least:", ["5 times", "50 times", "500 times"], 1, "At least fifty times, in Kingston, Toronto and across southern Ontario."),
+        Q("q4", "Black people were a larger share of Canada's prisoners than of Canada's population.", TF, 0, "True. Under 3 percent of the population but more than 9 percent of prisoners, according to the essay."),
+        Q("q5", "When his white friends heard about the stops, they usually:", ["believed him at once", "doubted him and asked what he had done", "reported it to the police"], 1, "Their doubt made him question his own memory, which is part of the harm he describes."),
+        Q("q6", "Which of these is the strongest geography connection in the essay?", ["his favourite coffee shop", "neighbourhoods where Black people live being policed more heavily", "the drive to Niagara Falls"], 1, "Where people live shapes how much police attention they get, which feeds inequality."),
+        Q("q7", "The essay argues Toronto has become a post-racial city.", TF, 1, "False. It argues that the post-racial image does not match the reality of anti-Black racism."),
+        Q("q8", "To see his own police file, the writer was told to:", ["ask at any station", "file a Freedom of Information request", "pay a fine"], 1, "An FOI request, which can take months."),
+        Q("q9", "Which statement best fits the essay's main point?", ["Canada's image as a fair, multicultural country does not match many Black Canadians' experience", "police stops are rare and random", "racism in Canada ended with abolition"], 0, "The essay sets the multicultural image against repeated, race-based police attention.")
       ])
     ]
   };
