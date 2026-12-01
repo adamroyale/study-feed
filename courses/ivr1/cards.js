@@ -463,6 +463,72 @@
         Q("q4", "How do you ask what something costs?", ["כמה עולה?", "מתי עולה?", "איפה עולה?"], 0, "«כמה עולה?» is how much does it cost."),
         Q("q5", "«החדר כל כך נחמד» means the room is:", ["a bit nice", "so nice", "not nice"], 1, "«כל כך» means so, so much."),
         Q("q6", "Which word means for example?", ["לפי", "למשל", "מחדש"], 1, "«למשל» is for example. «לפי» is according to.")
+      ]),
+
+      lesson("u7-l8", "Describing and comparing rooms (ISA prep)", [
+        E("e1", "What the independent study asks for", [
+          "Three parts: an email to a friend describing a new house (five sentences), six sentences comparing two rooms (three ways they differ, three ways they are alike), and a two-to-three-minute talk in Hebrew about a \"crazy room\" you designed.",
+          "Use the book's vocabulary, no translation apps, and check that every adjective matches its noun in gender and number."
+        ]),
+        E("e2", "The word bank for the email", [
+          "«מודרני» modern · «ישן» old · «יפה» pretty · «חדש» new · «מיוחד» special",
+          "«בינוני» medium-sized · «נוח» comfortable · «מעניין» interesting · «משעמם» boring",
+          "You need at least seven of these across five sentences, each sentence eight words or more."
+        ], "«יש לנו סלון גדול ומודרני, אבל המטבח ישן.» – We have a big, modern living room, but the kitchen is old."),
+        E("e3", "Same or different", [
+          "«שונה מ…» different from. «דומה ל…» similar to.",
+          "«החדר של חנה שונה מהחדר של משה כי…» – Hannah's room is different from Moshe's room because…",
+          "«החדר של חנה דומה לחדר של משה כי…» – Hannah's room is similar to Moshe's room because…"
+        ], "«מ» + «ה» becomes «מה…» (mehachéder) and «ל» + «ה» becomes «ל…» with the ha sound hidden inside (lachéder)."),
+        E("e4", "Where things are", [
+          "«ליד» next to · «על» on · «מתחת ל…» under · «קרוב ל…» close to · «רחוק מ…» far from",
+          "«מצד שמאל» on the left side · «מצד ימין» on the right side · «יש» there is · «אין» there isn't"
+        ], "«השטיח מתחת למיטה, והמדף מצד ימין.» – The rug is under the bed, and the shelf is on the right."),
+        E("e5", "More, less, like", [
+          "«יותר» more · «פחות» less · «כמו» like, as · «גם» also · «אבל» but",
+          "Hebrew says \"more big\" for bigger: «החדר של חנה יותר גדול» – Hannah's room is bigger. «פחות מעניין» – less interesting."
+        ]),
+        E("e6", "Make adjectives agree", [
+          "An adjective takes the gender and number of its noun: «חדר גדול», «מיטה גדולה», «חדרים גדולים», «מיטות גדולות».",
+          "Masculine nouns here: «חדר», «שולחן», «ארון», «שטיח», «חלון», «כיסא», «מדף». Feminine: «מיטה», «ספה», «דלת», «מנורה»."
+        ], "Watch out: «חלון» is masculine even though its plural «חלונות» ends in «ות»."),
+        E("e7", "The presentation questions", [
+          "«איזה חדר אתם בוחרים?» which room do you choose · «למה החדר מיוחד?» why is the room special",
+          "«מה אתם עושים בחדר?» what do you do in the room · «מה אתם מרגישים בחדר?» how do you feel in the room",
+          "«איזה רהיטים יש בחדר?» which furniture is in the room (name ten) · «איזה צבעים יש בחדר?» which colours · «למה אתם רוצים לגור בחדר הזה?» why do you want to live in this room"
+        ], "Prepare one or two sentences for each question and you have your two to three minutes."),
+        T("t1", "שונה מ…", "different from"),
+        T("t2", "דומה ל…", "similar to"),
+        T("t3", "מתחת ל…", "under, underneath"),
+        T("t4", "קרוב ל…", "close to"),
+        T("t5", "רחוק מ…", "far from"),
+        T("t6", "מצד שמאל", "on the left side"),
+        T("t7", "מצד ימין", "on the right side"),
+        T("t8", "יותר", "more", "«יותר גדול» bigger"),
+        T("t9", "פחות", "less, fewer"),
+        T("t10", "כמו", "like, as"),
+        T("t11", "אבל", "but"),
+        T("t12", "גם", "also, too"),
+        T("t13", "משעמם", "boring"),
+        T("t14", "בינוני", "medium, average-sized"),
+        T("t15", "יפה", "pretty, beautiful"),
+        T("t16", "חדש", "new"),
+        T("t17", "מרגיש / מרגישה", "feels"),
+        T("t18", "גר / גרה", "lives (in a place)"),
+        T("t19", "רהיטים", "furniture", "plural; one piece is «רהיט»"),
+        T("t20", "בוחר / בוחרת", "chooses"),
+        Q("q1", "«שונה מ…» means:", ["similar to", "different from", "next to"], 1, "«שונה מ» is different from. Similar to is «דומה ל»."),
+        Q("q2", "How does \"Hannah's room is similar to Moshe's room\" begin?", ["החדר של חנה דומה ל…", "החדר של חנה שונה מ…", "החדר של חנה ליד…"], 0, "«דומה ל» is similar to."),
+        Q("q3", "«מתחת ל…» means:", ["on top of", "under", "far from"], 1, "«מתחת ל» is under. On is «על», far from is «רחוק מ»."),
+        Q("q4", "Pick the right form: «מיטה ___»", ["גדול", "גדולה", "גדולים"], 1, "«מיטה» is feminine singular, so the adjective is «גדולה»."),
+        Q("q5", "«יותר» means:", ["less", "more", "exactly"], 1, "«יותר» is more. Less is «פחות», exactly is «בדיוק»."),
+        Q("q6", "«משעמם» means:", ["interesting", "boring", "modern"], 1, "«משעמם» is boring. Interesting is «מעניין»."),
+        Q("q7", "«רחוק מ…» means:", ["close to", "far from", "instead of"], 1, "«רחוק מ» is far from. Close to is «קרוב ל»."),
+        Q("q8", "Which word means but?", ["גם", "אבל", "כמו"], 1, "«אבל» is but. «גם» is also, «כמו» is like."),
+        Q("q9", "«איזה רהיטים יש בחדר?» asks about the room's:", ["colours", "furniture", "feelings"], 1, "«רהיטים» is furniture."),
+        Q("q10", "«מה אתם מרגישים בחדר?» asks:", ["what you do there", "how you feel there", "why you chose it"], 1, "«מרגישים» is feel."),
+        Q("q11", "Hebrew makes \"bigger\" by putting «יותר» before the adjective.", TF, 0, "True. «יותר גדול» is bigger, literally \"more big\"."),
+        Q("q12", "Pick the right form: «חדרים ___»", ["יפה", "יפים", "יפות"], 1, "«חדרים» is masculine plural, so the adjective is «יפים».")
       ])
     ]
   };
